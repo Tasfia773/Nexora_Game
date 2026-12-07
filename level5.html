@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Level 5 | The Last Trace</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- MENU OVERLAY -->
+    <div id="menu-overlay" class="menu-overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>PROJECT ZER(0)</h2>
+            <button type="button" id="menu-close">&times;</button>
+        </div>
+
+        <nav class="sidebar-links">
+
+            <a href="/">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="/levels">
+                <i class="fa-solid fa-layer-group"></i> Levels
+            </a>
+
+            <a href="/settings">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+
+            <a href="/account">
+                <i class="fa-solid fa-user"></i> Account
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NEXORA INVESTIGATION</p>
+            <small>ACCESS TERMINAL v1.0</small>
+        </div>
+
+    </aside>
+
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <button type="button" id="menu-toggle" class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="brand">NEXORA<span>.</span></div>
+
+        <div class="top-status">
+            <span class="status-dot"></span>
+            FINAL ARCHIVE CONNECTION
+        </div>
+
+        <a href="homepage.html" class="exit-link">EXIT ARCHIVE</a>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="intro">
+
+            <p class="eyebrow">FINAL INVESTIGATION // LEVEL 05</p>
+
+            <h1>THE LAST <span>TRACE</span></h1>
+
+            <p>
+                Four investigations. Countless unanswered questions.
+                Someone left a trail inside the archive.
+                This time, don't search for a password.
+                Search for the person behind the evidence.
+            </p>
+
+        </section>
+
+
+        <section class="archive-window">
+
+            <div class="archive-header">
+
+                <div>
+                    <p class="small-label">RECOVERED DIRECTORY</p>
+                    <h2>PROJECT_0 / FINAL_ARCHIVE</h2>
+                </div>
+
+                <div class="archive-count">
+                    <span id="unlockedCount">1</span> / 6 FILES UNLOCKED
+                </div>
+
+            </div>
+
+
+            <div class="archive-layout">
+
+                <aside class="file-sidebar">
+
+                    <p class="sidebar-title">ARCHIVE FILES</p>
+
+                    <div id="fileList" class="file-list"></div>
+
+                    <div class="sidebar-note">
+                        <span class="status-dot"></span>
+                        SYSTEM ONLINE
+                    </div>
+
+                </aside>
+
+
+                <section class="file-viewer">
+
+                    <div id="emptyViewer" class="empty-viewer">
+
+                        <div class="folder-icon">▤</div>
+
+                        <h3>NO FILE SELECTED</h3>
+
+                        <p>
+                            Select an unlocked file and click
+                            <strong>OPEN FILE</strong> to inspect its contents.
+                        </p>
+
+                    </div>
+
+                    <div id="fileContent" class="file-content hidden"></div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+
+        <footer class="page-footer">
+            <span>NEXORA INTERNAL ARCHIVE</span>
+            <span>UNAUTHORIZED ACCESS WILL BE LOGGED</span>
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="sidebar.js"></script>
+    <script src="script5.js"></script>
+
+</body>
+</html>

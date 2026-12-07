@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Account | PROJECT ZER(0)</title>
+
+    <link rel="stylesheet" href="next.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="top-navbar">
+
+        <button type="button" id="menu-toggle" class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <h2 class="brand">PROJECT ZER(0)</h2>
+
+    </header>
+
+
+    <!-- SIDEBAR OVERLAY -->
+
+    <div id="menu-overlay"></div>
+
+
+    <!-- SIDEBAR -->
+
+    <aside id="sidebar">
+
+        <div class="sidebar-header">
+
+            <h2>PROJECT ZER(0)</h2>
+
+            <button id="menu-close" type="button">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <!-- NAVIGATION LINKS -->
+
+        <nav class="sidebar-links">
+
+            <a href="/">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="/levels">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>Levels</span>
+            </a>
+
+            <a href="/settings">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <a href="/account">
+                <i class="fa-solid fa-user"></i>
+                <span>Account</span>
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR FOOTER -->
+
+        <div class="sidebar-footer">
+
+            <p>NEXORA INVESTIGATION</p>
+
+            <span>ACCESS TERMINAL v1.0</span>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ACCOUNT CONTENT -->
+
+    <main class="account-container">
+
+        <div class="page-heading">
+
+            <h1>Account <span>Overview</span></h1>
+
+            <p class="subtitle">
+                Your identity inside the Nexora investigation.
+            </p>
+
+        </div>
+
+
+        <section class="profile-card">
+
+
+            <!-- PROFILE HEADER -->
+
+            <div class="profile-top">
+
+                <div class="avatar">
+                    <i class="fa-solid fa-user-secret"></i>
+                </div>
+
+                <div class="profile-heading">
+
+                    <p>INVESTIGATOR</p>
+
+                    <h2 id="account-username">Loading...</h2>
+
+                    <span class="status">
+                        <span class="status-dot"></span>
+                        ACTIVE ACCOUNT
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PERSONAL INFORMATION -->
+
+            <div class="section-heading">
+
+                <i class="fa-regular fa-id-card"></i>
+
+                <h3>PERSONAL INFORMATION</h3>
+
+            </div>
+
+
+            <div class="details-grid">
+
+                <div class="info-box">
+                    <span>FIRST NAME</span>
+                    <p id="first-name">-</p>
+                </div>
+
+                <div class="info-box">
+                    <span>LAST NAME</span>
+                    <p id="last-name">-</p>
+                </div>
+
+                <div class="info-box">
+                    <span>USERNAME</span>
+                    <p id="username">-</p>
+                </div>
+
+                <div class="info-box">
+                    <span>EMAIL ADDRESS</span>
+                    <p id="email">-</p>
+                </div>
+
+                <div class="info-box">
+                    <span>PHONE NUMBER</span>
+                    <p id="phone">-</p>
+                </div>
+
+                <div class="info-box">
+                    <span>CURRENT LEVEL</span>
+                    <p id="current-level">Level 1</p>
+                </div>
+
+            </div>
+
+
+            <!-- ACCOUNT FOOTER -->
+
+            <div class="account-footer">
+
+                <div>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Your account information is private.
+                </div>
+
+                <button id="logout-btn" type="button">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    LOG OUT
+
+                </button>
+
+            </div>
+
+<!-- DANGER ZONE -->
+
+<div class="danger-zone">
+
+    <div class="danger-info">
+
+        <h3>DELETE ACCOUNT</h3>
+
+        <p>
+            Permanently delete your Nexora investigator account.
+            This action cannot be undone.
+        </p>
+
+    </div>
+
+    <button id="delete-account-btn" type="button">
+        <i class="fa-solid fa-trash"></i>
+        DELETE ACCOUNT
+    </button>
+
+</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="sidebar.js"></script>
+    <script src="account.js"></script>
+
+</body>
+
+</html>

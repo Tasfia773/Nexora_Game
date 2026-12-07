@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Level 4 | The False Alibi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="level4">
+
+    <!-- MENU OVERLAY -->
+    <div id="menu-overlay" class="menu-overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>PROJECT ZER(0)</h2>
+            <button type="button" id="menu-close">&times;</button>
+        </div>
+
+        <nav class="sidebar-links">
+
+            <a href="/">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="/levels">
+                <i class="fa-solid fa-layer-group"></i> Levels
+            </a>
+
+            <a href="/settings">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+
+            <a href="/account">
+                <i class="fa-solid fa-user"></i> Account
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NEXORA INVESTIGATION</p>
+            <small>ACCESS TERMINAL v1.0</small>
+        </div>
+
+    </aside>
+
+
+    <!-- HEADER -->
+    <header class="case-header">
+
+        <button type="button" id="menu-toggle" class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="brand">
+            <span class="status-dot"></span>
+            NEXORA
+        </div>
+
+        <div class="case-info">
+            CASE_004 // THE FALSE ALIBI
+        </div>
+
+        <div class="system-status">
+            SYSTEM: <span>UNSTABLE</span>
+        </div>
+
+    </header>
+
+
+    <!-- MAIN INVESTIGATION AREA -->
+    <main class="investigation">
+
+        <!-- TERMINAL STORY -->
+        <section class="terminal-panel">
+
+            <div class="terminal-top">
+
+                <div class="terminal-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>nexora@internal-system:~</p>
+
+                <span class="terminal-label">TERMINAL</span>
+
+            </div>
+
+
+            <div class="terminal-body">
+
+                <p class="terminal-line">
+                    INITIALIZING CASE FILE 004...
+                </p>
+
+                <div id="story-output">
+                    I know, I know.
+
+                    This entire investigation must have made
+                    your mind incredibly chaotic.
+
+                    And I am sure you have already discovered
+                    some clues and formed your own suspicions.
+
+                    But I still have my doubts about your
+                    conclusions.
+
+                    Let's see what you might have missed.
+
+                    <br><br>
+
+                    <b>Good luck, CEO.</b>
+                </div>
+
+
+                <button id="continue-btn" type="button">
+                    CHECK THE DATABASE &gt;
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- DATABASE INVESTIGATION -->
+        <section class="database-panel" id="database-panel">
+
+            <div class="section-heading">
+                <span class="status-dot"></span>
+                INVESTIGATION CONSOLE
+            </div>
+
+
+            <p class="database-intro">
+                Investigate the records, examine the available
+                evidence, and uncover what actually happened.
+            </p>
+
+
+            <!-- DATABASE OPTIONS -->
+            <div class="database-tools">
+
+                <button id="registry-btn" type="button">
+                    EMPLOYEE REGISTRY
+                </button>
+
+                <button id="session-btn" type="button">
+                    SESSION AUDIT
+                </button>
+
+                <button id="account-btn" type="button">
+                    ACCOUNT LOOKUP
+                </button>
+
+            </div>
+
+
+            <!-- SEARCH AREA -->
+            <div class="search-panel">
+
+                <label for="search-input" id="search-label">
+                    SEARCH EMPLOYEE ID
+                </label>
+
+                <div class="search-row">
+
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Enter Employee ID..."
+                        autocomplete="off"
+                    >
+
+                    <button id="search-btn" type="button">
+                        SEARCH
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DATABASE RESULTS -->
+            <div class="result-panel">
+
+                <h3>QUERY RESULTS</h3>
+
+                <div id="result-output" aria-live="polite">
+                    &gt; Select a database to begin investigation.
+                </div>
+
+            </div>
+
+
+            <!-- COLLECTED EVIDENCE -->
+            <div class="evidence-panel">
+
+                <h3>EVIDENCE LOG</h3>
+
+                <div id="evidence-list" aria-live="polite">
+                    No evidence collected yet.
+                </div>
+
+            </div>
+
+
+            <!-- FINAL ANALYSIS -->
+            <div id="final-question" hidden>
+
+                <section class="final-analysis">
+
+                    <h3>FINAL ANALYSIS</h3>
+
+                    <p>
+                        The ID 405ER is not registered as an employee.
+                        However, its session is linked to credentials
+                        belonging to B017G.
+                    </p>
+
+                    <p>
+                        B017G belongs to Gracy Scarlett, whose account
+                        was terminated. But does this prove that Gracy
+                        personally controlled that session?
+                    </p>
+
+
+                    <!-- ANSWER OPTIONS -->
+                    <div class="analysis-options">
+
+                        <button class="analysis-option" data-answer="wrong" type="button">
+                            Yes. The account belongs to Gracy.
+                        </button>
+
+                        <button class="analysis-option" data-answer="correct" type="button">
+                            No. The records link the credentials, but do not
+                            prove who controlled the session.
+                        </button>
+
+                        <button class="analysis-option" data-answer="wrong" type="button">
+                            405ER must be a real employee.
+                        </button>
+
+                    </div>
+
+
+                    <p id="analysis-feedback" aria-live="polite"></p>
+
+                    <p id="answer-feedback" aria-live="polite"></p>
+
+                    <p class="analysis-hint">
+                        Investigate all three databases before answering.
+                    </p>
+
+
+                    <!-- NEXT LEVEL -->
+                    <button
+                        id="next-chapter"
+                        type="button"
+                        hidden
+                    >
+                        PROCEED TO NEXT &gt;
+                    </button>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="sidebar.js"></script>
+    <script src="script4.js"></script>
+
+</body>
+</html>

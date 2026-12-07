@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="signup">
+    <h1 class="signup">Sign Up & Enter the chaotic world</h1>
+   <div class="mainbox">
+
+    <form id="signup-form">
+
+        <div class="name">
+            <p>OKAY LET'S DO THESE FORMALITIES</p>
+
+            <input type="text" id="first-name" name="firstName" placeholder="Enter first name">
+            <small class="error" id="first-name-error"></small>
+
+            <input type="text" id="last-name" name="lastName"placeholder="Enter last name">
+            <small class="error" id="last-name-error"></small>
+
+            <input type="text" id="username" name="username" placeholder="Choose a good username">
+            <small class="error" id="username-error"></small>
+        </div>
+
+        <div class="email">
+
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+            <small class="error" id="email-error"></small>
+
+            <input type="text" id="phone" name="phone" placeholder="Enter phone">
+            <small class="error" id="phone-error"></small>
+        </div>
+
+        <div class="password-box1">
+            <input type="password" id="password" name="password" placeholder="Enter your password">
+            <button type="button" id="togglePassword" class="eye-btn1">👁</button>
+        </div>
+        <small class="error" id="password-error"></small>
+
+        <div class="password-box1">
+            <input type="password" id="confirm-password" placeholder="Confirm your password">
+            <button type="button" id="toggleConfirmPassword" class="eye-btn1">👁</button>
+        </div>
+        <small class="error" id="confirm-password-error"></small>
+
+        <button type="submit" class="level-btn-for-signup">
+            Register
+        </button>
+
+    </form>
+
+</div>
+
+    <script src="signup.js"></script>
+</body>
+</html>

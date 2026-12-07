@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Nexora</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login">
+
+    <h1>Welcome to the world of funs and chaos</h1>
+
+    <h3>Are you bored??? Then let's roll into something fun</h3>
+
+
+    <div class="box1">
+
+        <form id="login-form" novalidate>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your username/email"
+                autocomplete="username"
+            >
+
+            <small class="error" id="username-error"></small>
+
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                >
+
+                <button
+                    type="button"
+                    id="togglePassword"
+                    class="eye-btn"
+                >👁</button>
+
+            </div>
+
+            <small class="error" id="password-error"></small>
+
+
+            <button type="submit" class="login-btn">
+                Login!!
+            </button>
+        </form>
+
+    </div>
+
+
+    <p class="signupcall">
+        Don't have an account?? Bro then quickly signup and explore
+    </p>
+
+    <p>Bro hurry up!!</p>
+
+    <a class="signup" href="/signup">Sign Up</a>
+
+
+    <script src="login.js"></script>
+
+</body>
+</html>

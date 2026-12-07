@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Terminal's Logger</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="home">
+
+    <!-- Navigation Bar -->
+  
+<!-- Navigation Bar -->
+<div class="toolbar">
+
+    <button type="button" id="menu-toggle" class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <h2>PROJECT ZER(0)</h2>
+
+    <!-- When user is NOT logged in -->
+    <div class="auth-links" id="auth-links">
+
+        <i class="fa-solid fa-right-to-bracket"></i>
+        <a href="/login">Login</a>
+
+        <i class="fa-solid fa-person-circle-plus"></i>
+        <a href="/signup">Sign up</a>
+
+    </div>
+
+    <!-- When user IS logged in -->
+    <div class="user-info" id="user-info" hidden>
+
+        <button type="button" id="logout-btn">
+            Logout
+        </button>
+
+        <i class="fa-solid fa-user"></i>
+        <a href="/account" id="account-link">Account</a>
+
+    </div>
+
+</div>
+
+<!-- Sidebar Overlay -->
+<div id="menu-overlay" class="menu-overlay"></div>
+
+<!-- Sidebar -->
+<aside id="sidebar" class="sidebar">
+
+    <div class="sidebar-header">
+        <h2>PROJECT ZER(0)</h2>
+
+        <button type="button" id="menu-close">
+            &times;
+        </button>
+    </div>
+
+    <nav class="sidebar-links">
+
+        <a href="/">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+
+        <a href="/levels">
+            <i class="fa-solid fa-layer-group"></i>
+            Levels
+        </a>
+
+        <a href="/settings">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </a>
+
+        <a href="/account">
+            <i class="fa-solid fa-user"></i>
+            Account
+        </a>
+
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>NEXORA INVESTIGATION</p>
+        <small>ACCESS TERMINAL v1.0</small>
+    </div>
+
+</aside>
+
+
+
+    <!-- Main Section -->
+    
+<!-- Main Section -->
+<main class="game-home">
+
+    <div class="mainbox">
+        <div class="bg-image-layer"></div>
+
+        <!-- LEFT SIDE: ALL TEXT -->
+        <div class="game-content">
+
+            <p class="terminal-label">
+                &gt; SYSTEM INITIALIZED_
+            </p>
+
+            <h1>PROJECT ZER(0)</h1>
+
+            <h5>
+                A company has suddenly lost its new project's database.
+                Now, they need YOU to solve the case.
+            </h5>
+
+            <h5>
+                Be brave. Follow the clues. Analyze the evidence.
+                Choose wisely and become the detective who uncovers
+                the truth hidden inside the terminal.
+            </h5>
+
+            <h6>
+                Good luck, detective. Trust nothing blindly.
+            </h6>
+
+            <button class="start-btn" type="button" onclick="startGame()">
+
+    <span>START GAME</span>
+    <i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+        </div>
+
+        <!-- RIGHT SIDE: HACKER IMAGE -->
+        <div class="game-image">
+
+            <img
+                src="https://www.aljazeera.com/wp-content/uploads/2022/08/GettyImages-540848970.jpg?resize=770%2C513&quality=80"
+                alt="Hacker working inside a digital terminal">
+
+        </div>
+
+    </div>
+
+</main>
+
+    <script src="home.js"></script>
+
+</body>
+
+</html>

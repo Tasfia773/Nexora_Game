@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Level 1 | The Anonymous Text</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+    <body class="level1">
+
+<!-- SIDEBAR -->
+<div id="menu-overlay" class="menu-overlay"></div>
+
+<aside id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+        <h2>PROJECT ZER(0)</h2>
+        <button type="button" id="menu-close">&times;</button>
+    </div>
+
+    <nav class="sidebar-links">
+        <a href="/"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="/levels"><i class="fa-solid fa-layer-group"></i> Levels</a>
+        <a href="/settings"><i class="fa-solid fa-gear"></i> Settings</a>
+        <a href="/account"><i class="fa-solid fa-user"></i> Account</a>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>NEXORA INVESTIGATION</p>
+        <small>ACCESS TERMINAL v1.0</small>
+    </div>
+</aside>
+
+    <!-- TOP BAR -->
+   
+<!-- TOP BAR -->
+<header class="case-header">
+
+    <button type="button" id="menu-toggle" class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="brand">
+        <span class="status-dot"></span>
+        NEXORA
+    </div>
+
+    <div class="case-info">
+        CASE_001 // THE ANONYMOUS TEXT
+    </div>
+
+    <div class="system-status">
+        SYSTEM: <span>UNSTABLE</span>
+    </div>
+
+</header>
+
+    </header>
+
+
+    <!-- MAIN GAME AREA -->
+    <main class="investigation">
+
+        <!-- TERMINAL STORY -->
+        <section class="terminal-panel">
+
+            <div class="terminal-top">
+                <div class="terminal-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>nexora@internal-system:~</p>
+
+                <span class="terminal-label">TERMINAL</span>
+            </div>
+
+            <div class="terminal-body">
+
+                <p class="terminal-line">ANONYMOUS TEXT IN THE SYSTEM TERMINAL....</p>
+
+                <div id="story-output">
+Well done, Mr. Winden! I knew you wouldn't disappoint me. Impressive work decoding the number. And I suppose you're already wondering who I am?
+
+Don't overthink it.. You'll definitely find your answers sooner than you expect.Just check on your phone another notification just appeared!
+
+<b>Good luck, Mr. Winden.</b>
+
+                </div>
+
+                <button id="continue-btn" type="button">
+                    SEE THE NOTIFICATION &gt;
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- PHONE NOTIFICATION -->
+        
+<section class="notification-panel" id="notification-panel" hidden>
+
+    <div class="section-heading">
+        <span class="status-dot"></span>
+        INCOMING NOTIFICATION
+    </div>
+
+    <div class="notification-card">
+
+        <p class="notification-source">
+            ANONYMOUS // 00:07 AM
+        </p>
+
+        <h2>One New Message</h2>
+
+        <p id="notification-text">
+        A little wisdom for you, Mr. Winden.
+Decode The given quote using ceaser cipher...<b>**QHYHU WUXVW DQ BRQH**</b><br>The answer might be closer to the truth than you think.
+        </p>
+        
+
+        <p class="hidden-clue">Caesar's secret lies in a triangle. Find its corners, then turn back. 
+        </p>
+
+        <button id="see-notification" type="button">
+            GO DOWN &darr;
+        </button>
+
+        <!-- ANSWER AREA -->
+        <div id="answer-area" hidden>
+
+            <label for="answer-input">
+                ENTER THE DECODED QUOTE
+            </label>
+
+            <input
+                type="text"
+                id="answer-input"
+                placeholder="Enter your answer..."
+                autocomplete="off"
+            >
+
+            <button id="submit-answer" type="button">
+                SUBMIT ANSWER
+            </button>
+
+            <p id="answer-feedback" aria-live="polite"></p>
+
+            <button id="next-chapter" type="button" hidden>
+                NOW GO TO NEXT CHAPTER &gt;
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+    <script src="sidebar.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

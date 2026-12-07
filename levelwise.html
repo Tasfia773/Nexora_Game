@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexora | Level Selection</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="levelwise">
+
+    <!-- SIDEBAR -->
+
+    <div id="menu-overlay" class="menu-overlay"></div>
+
+    <aside id="sidebar" class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>PROJECT ZER(0)</h2>
+            <button type="button" id="menu-close">&times;</button>
+        </div>
+
+        <nav class="sidebar-links">
+            <a href="/">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="/levels">
+                <i class="fa-solid fa-layer-group"></i> Levels
+            </a>
+
+            <a href="/settings">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+
+            <a href="/account">
+                <i class="fa-solid fa-user"></i> Account
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NEXORA INVESTIGATION</p>
+            <small>ACCESS TERMINAL v1.0</small>
+        </div>
+
+    </aside>
+
+
+    <!-- LEVEL SELECTION -->
+    <h1>No more bordome!! Let's investigate Nexora's case</h1>
+
+    <div class="level-names">
+
+        <a href="level-1" class="level-btn" id="level1">
+            Level-1 <b>The Anonymous Text</b>
+            <span class="level-status">UNLOCKED</span>
+        </a>
+
+        <a href="level-2" class="level-btn" id="level2">
+            Level-2 <b>The Secret Passkey</b>
+            <span class="level-status">LOCKED</span>
+        </a>
+
+        <a href="level-3" class="level-btn" id="level3">
+            Level-3 <b>The Hidden Record</b>
+            <span class="level-status">LOCKED</span>
+        </a>
+
+        <a href="level-4" class="level-btn" id="level4">
+            Level-4 <b>The False Alibi</b>
+            <span class="level-status">LOCKED</span>
+        </a>
+
+        <a href="level-5" class="level-btn" id="level5">
+            Level-5 <b>The Mastermind</b>
+            <span class="level-status">LOCKED</span>
+        </a>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="sidebar.js"></script>
+    <script src="levels.js"></script>
+
+</body>
+</html>

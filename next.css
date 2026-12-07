@@ -1,0 +1,975 @@
+
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050807;
+    color: #e8eee9;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   TOP NAVBAR
+========================= */
+
+.top-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+
+    padding: 0 25px;
+
+    background: #080d0a;
+    border-bottom: 1px solid #24412c;
+
+    z-index: 1000;
+}
+
+.top-navbar .brand {
+    color: #39ff78;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.menu-toggle {
+    background: transparent;
+    border: none;
+    color: #39ff78;
+    font-size: 21px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: -390px;
+
+    width: 390px;
+    max-width: 85%;
+    height: 100vh;
+
+    background: #030906;
+    border-right: 1px solid #183b25;
+
+    padding: 30px;
+
+    z-index: 1001;
+    transition: left 0.3s ease;
+}
+
+#sidebar.active {
+    left: 0;
+}
+
+
+/* Sidebar Header */
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 25px;
+    border-bottom: 1px solid #24432e;
+}
+
+.sidebar-header h2 {
+    color: #39ff78;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+#menu-close {
+    background: transparent;
+    border: none;
+    color: #39ff78;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+/* Sidebar Navigation */
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    padding-top: 35px;
+}
+
+.sidebar-links a {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    padding: 20px;
+
+    color: #dce8df;
+    font-size: 18px;
+    text-decoration: none;
+
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.sidebar-links a i {
+    width: 25px;
+    text-align: center;
+    color: #39ff78;
+    font-size: 21px;
+}
+
+.sidebar-links a:hover {
+    background: #102016;
+    color: #39ff78;
+}
+
+
+/* Sidebar Footer */
+
+.sidebar-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+
+    padding-top: 18px;
+    border-top: 1px solid #24432e;
+}
+
+.sidebar-footer p {
+    color: #39ff78;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.sidebar-footer span {
+    color: #627568;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+
+/* Sidebar Overlay */
+
+#menu-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    z-index: 1000;
+    display: none;
+}
+
+#menu-overlay.active {
+    display: block;
+}
+
+
+/* =========================
+   ACCOUNT CONTAINER
+========================= */
+
+.account-container {
+    width: min(850px, 90%);
+    margin: 100px auto 50px;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    color: #f0f5f1;
+}
+
+.page-heading h1 span {
+    color: #39ff78;
+}
+
+.subtitle {
+    color: #84948a;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card {
+    background: linear-gradient(145deg, #0d1710, #080d09);
+    border: 1px solid #24432e;
+    border-radius: 13px;
+
+    padding: 32px;
+    box-shadow: 0 12px 45px #0008;
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding-bottom: 30px;
+    border-bottom: 1px solid #203428;
+}
+
+.avatar {
+    width: 75px;
+    height: 75px;
+
+    border-radius: 50%;
+    background: #142b1c;
+    border: 1px solid #39ff78;
+
+    display: grid;
+    place-items: center;
+
+    color: #39ff78;
+    font-size: 30px;
+}
+
+.profile-heading p {
+    color: #8a9b8e;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.profile-heading h2 {
+    color: #39ff78;
+    font-size: 22px;
+    margin-bottom: 9px;
+}
+
+.status {
+    font-size: 10px;
+    color: #9aa99e;
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+
+    background: #39ff78;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+
+/* =========================
+   PERSONAL INFORMATION
+========================= */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 30px 0 20px;
+    color: #39ff78;
+}
+
+.section-heading h3 {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-box {
+    background: #0b120d;
+    border: 1px solid #1c3022;
+    border-radius: 8px;
+
+    padding: 18px;
+    min-width: 0;
+}
+
+.info-box span {
+    display: block;
+    color: #829287;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 11px;
+}
+
+.info-box p {
+    color: #e7f0e9;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================
+   ACCOUNT FOOTER
+========================= */
+
+.account-footer {
+    margin-top: 30px;
+    padding-top: 22px;
+
+    border-top: 1px solid #203428;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.account-footer div {
+    color: #829287;
+    font-size: 12px;
+}
+
+.account-footer div i {
+    color: #39ff78;
+    margin-right: 7px;
+}
+
+#logout-btn {
+    background: transparent;
+    border: 1px solid #39ff78;
+    color: #39ff78;
+
+    padding: 11px 17px;
+    border-radius: 5px;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#logout-btn:hover {
+    background: #39ff78;
+    color: #050807;
+}
+
+
+/* ========================================
+   DANGER ZONE
+======================================== */
+
+.danger-zone {
+    margin-top: 35px;
+    padding: 22px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: rgba(255, 55, 55, 0.04);
+    border: 1px solid rgba(255, 65, 65, 0.25);
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.danger-zone:hover {
+    border-color: rgba(255, 65, 65, 0.5);
+    background: rgba(255, 55, 55, 0.07);
+}
+
+
+/* DANGER INFORMATION */
+
+.danger-info h3 {
+    margin: 0 0 10px;
+
+    color: #ff5555;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+}
+
+.danger-info p {
+    margin: 0;
+
+    color: #999;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* DELETE BUTTON */
+
+#delete-account-btn {
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    background: transparent;
+    border: 1px solid #ff4545;
+    border-radius: 6px;
+
+    color: #ff5555;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+#delete-account-btn:hover {
+    background: #ff4545;
+    color: #050807;
+
+    box-shadow: 0 0 15px rgba(255, 69, 69, 0.3);
+}
+
+#delete-account-btn:active {
+    transform: scale(0.96);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .danger-zone {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #delete-account-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================
+   SETTINGS PAGE
+========================================== */
+
+body.settings-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #050807;
+    color: #d6ffe0;
+    font-family: "Courier New", monospace;
+}
+
+body.settings-page * {
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   PAGE LAYOUT
+========================================== */
+
+.settings-page .page-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.settings-page .sidebar {
+    width: 240px;
+    min-height: 100vh;
+    padding: 35px 22px;
+    background: #080e0a;
+    border-right: 1px solid #183321;
+    flex-shrink: 0;
+}
+
+.settings-page .logo {
+    color: #39ff78;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.settings-page .sidebar-subtitle {
+    color: #63766a;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-top: 8px;
+}
+
+.settings-page .navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 55px;
+}
+
+.settings-page .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    color: #8b9e90;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.settings-page .nav-link:hover,
+.settings-page .nav-link.active {
+    color: #39ff78;
+    background: rgba(57, 255, 120, 0.08);
+}
+
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.settings-page .main-content {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    padding: 55px 60px;
+    margin: 0 auto;
+}
+
+.settings-page .page-header {
+    margin-bottom: 35px;
+}
+
+.settings-page .header-tag {
+    color: #39ff78;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.settings-page .page-header h1 {
+    color: #d6ffe0;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin: 12px 0;
+}
+
+.settings-page .header-description {
+    color: #829487;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   SETTINGS CARDS
+========================================== */
+
+.settings-page .settings-card {
+    background: #080e0a;
+    border: 1px solid #193523;
+    border-radius: 8px;
+    padding: 25px 28px;
+    margin-bottom: 20px;
+    transition: border-color 0.3s;
+}
+
+.settings-page .settings-card:hover {
+    border-color: #28583a;
+}
+
+.settings-page .card-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.settings-page .card-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #28583a;
+    border-radius: 6px;
+    color: #39ff78;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.settings-page .card-heading h2 {
+    color: #d6ffe0;
+    font-size: 16px;
+    margin: 0 0 7px;
+}
+
+.settings-page .card-heading p {
+    color: #748779;
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* ==========================================
+   DETAIL ROWS
+========================================== */
+
+.settings-page .detail-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.settings-page .detail-row,
+.settings-page .progress-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.settings-page .detail-row span,
+.settings-page .progress-info span {
+    color: #84958a;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.settings-page .detail-row strong,
+.settings-page .progress-info strong {
+    color: #39ff78;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   ACTION ROW AND BUTTONS
+========================================== */
+
+.settings-page .action-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.settings-page .action-row p {
+    color: #829487;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.settings-page .action-btn,
+.settings-page .danger-btn {
+    padding: 13px 20px;
+    min-width: 155px;
+    background: transparent;
+    border: 1px solid #39ff78;
+    border-radius: 5px;
+    color: #39ff78;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.settings-page .action-btn:hover {
+    background: #39ff78;
+    color: #050807;
+    box-shadow: 0 0 15px rgba(57, 255, 120, 0.2);
+}
+
+.settings-page .danger-btn {
+    border-color: #bd5555;
+    color: #e47777;
+}
+
+.settings-page .danger-btn:hover {
+    background: #bd5555;
+    color: white;
+}
+
+.settings-page button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   CHANGE PASSWORD SLIDE
+========================================== */
+
+#password-form-wrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+}
+
+#password-form-wrapper.show {
+    grid-template-rows: 1fr;
+}
+
+.settings-page .password-form {
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding-top: 0;
+    transition: padding-top 0.4s ease;
+}
+
+#password-form-wrapper.show .password-form {
+    padding-top: 25px;
+}
+
+.settings-page .password-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    width: 100%;
+}
+
+.settings-page .password-field label {
+    color: #84958a;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.settings-page .password-field input {
+    width: 100%;
+    padding: 14px 16px;
+    background: #050807;
+    border: 1px solid #1b3827;
+    border-radius: 6px;
+    color: #d6ffe0;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.settings-page .password-field input:focus {
+    border-color: #39ff78;
+    box-shadow: 0 0 10px rgba(57, 255, 120, 0.1);
+}
+
+.settings-page .password-field input::placeholder {
+    color: #526358;
+}
+
+#password-message {
+    font-size: 12px;
+    margin: 0;
+    min-height: 15px;
+}
+
+
+/* ==========================================
+   CURRENT PROGRESS
+========================================== */
+
+.settings-page .progress-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.settings-page .progress-track {
+    width: 100%;
+    height: 7px;
+    background: #17251b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.settings-page #progress-fill {
+    width: 20%;
+    height: 100%;
+    background: #39ff78;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.settings-page #progress-note {
+    color: #748779;
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* ==========================================
+   DANGER CARDS
+========================================== */
+
+.settings-page .danger-card {
+    border-color: #382323;
+}
+
+.settings-page .danger-card:hover {
+    border-color: #784040;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.settings-page .page-footer {
+    color: #526358;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-top: 40px;
+}
+
+
+
+/* ========================================
+   RESPONSIVE SETTINGS PAGE
+======================================== */
+
+@media screen and (max-width: 850px) {
+
+    .settings-page .sidebar {
+        width: 190px;
+        padding: 30px 15px;
+    }
+
+    .settings-page .main-content {
+        padding: 40px 25px;
+        min-width: 0;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    body.settings-page {
+        width: 100%;
+        min-width: 0;
+        overflow-x: clip;
+    }
+
+    .settings-page .page-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .settings-page .page-container > .sidebar {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 20px;
+        border-right: none;
+        border-bottom: 1px solid #183321;
+    }
+
+    .settings-page .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin-top: 20px;
+    }
+
+    .settings-page .nav-link {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .settings-page .main-content {
+        flex: 1 1 auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 30px 16px;
+    }
+
+    .settings-page .settings-card {
+        width: 100%;
+        min-width: 0;
+        padding: 20px 17px;
+    }
+
+    .settings-page .page-header h1 {
+        font-size: 25px;
+    }
+
+    .settings-page .action-row {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .settings-page .action-btn,
+    .settings-page .danger-btn {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .settings-page .detail-row {
+        align-items: flex-start;
+    }
+
+    .settings-page .detail-row strong {
+        text-align: right;
+        min-width: 0;
+    }
+
+}
+@media (max-width: 600px) {
+    .settings-page .main-content {
+        padding-top: 90px;
+    }
+}

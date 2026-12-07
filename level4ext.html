@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project 0 | Hidden Archive</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="level4ext">
+
+    <!-- MENU OVERLAY -->
+    <div id="menu-overlay" class="menu-overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>PROJECT ZER(0)</h2>
+            <button type="button" id="menu-close">&times;</button>
+        </div>
+
+        <nav class="sidebar-links">
+
+            <a href="/">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="/levels">
+                <i class="fa-solid fa-layer-group"></i> Levels
+            </a>
+
+            <a href="/settings">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+
+            <a href="/account">
+                <i class="fa-solid fa-user"></i> Account
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NEXORA INVESTIGATION</p>
+            <small>ACCESS TERMINAL v1.0</small>
+        </div>
+
+    </aside>
+
+
+    <!-- HEADER -->
+    <header class="case-header">
+
+        <button type="button" id="menu-toggle" class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="header-left">
+            <span class="status-dot"></span>
+            NEXORA // RESTRICTED ARCHIVE
+        </div>
+
+        <div class="header-right">
+            CASE_004 // HIDDEN FILE
+        </div>
+
+    </header>
+
+
+    <main class="archive-container">
+
+        <div class="page-label">
+            <span>PROJECT_0</span>
+            <span class="restricted">ACCESS RESTRICTED</span>
+        </div>
+
+
+        <section class="story-panel">
+
+            <p class="system-text">[ SYSTEM MESSAGE ]</p>
+
+            <h1>THE HIDDEN ARCHIVE</h1>
+
+            <p>
+                The investigation was supposed to end here.
+                But one encrypted archive remained hidden
+                inside Project_0.
+            </p>
+
+            <div class="file-box">
+                <span class="file-icon">▣</span>
+                <div>
+                    <strong>PROJECT_0_FINAL_ACCESS.enc</strong>
+                    <small>ENCRYPTED FILE // UNKNOWN ORIGIN</small>
+                </div>
+            </div>
+
+            <p>
+                Someone tried to protect this file with a
+                three-digit verification code.
+            </p>
+
+            <p class="warning-text">
+                WARNING: UNAUTHORIZED ACCESS MAY SEAL THE ARCHIVE.
+            </p>
+
+        </section>
+
+
+        <section class="lock-panel">
+
+            <div class="lock-heading">
+                <span class="lock-icon">⌑</span>
+                <h2>SECURITY VERIFICATION</h2>
+            </div>
+
+            <p class="lock-description">
+                Five recorded clues were recovered.
+                Find the three-digit code to decrypt the archive.
+            </p>
+
+
+            <div class="clue-list">
+
+                <div class="clue">
+                    <span class="clue-number">01</span>
+                    <div>
+                        <strong>682</strong>
+                        <p>One digit is correct and well placed.</p>
+                    </div>
+                </div>
+
+                <div class="clue">
+                    <span class="clue-number">02</span>
+                    <div>
+                        <strong>614</strong>
+                        <p>One digit is correct but misplaced.</p>
+                    </div>
+                </div>
+
+                <div class="clue">
+                    <span class="clue-number">03</span>
+                    <div>
+                        <strong>206</strong>
+                        <p>Two digits are correct but misplaced.</p>
+                    </div>
+                </div>
+
+                <div class="clue">
+                    <span class="clue-number">04</span>
+                    <div>
+                        <strong>738</strong>
+                        <p>Nothing is correct.</p>
+                    </div>
+                </div>
+
+                <div class="clue">
+                    <span class="clue-number">05</span>
+                    <div>
+                        <strong>780</strong>
+                        <p>One digit is correct but misplaced.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="verification-area">
+
+                <label for="lock-input">
+                    ENTER THREE-DIGIT ACCESS CODE
+                </label>
+
+                <div class="input-row">
+
+                    <input
+                        type="text"
+                        id="lock-input"
+                        maxlength="3"
+                        inputmode="numeric"
+                        placeholder="000"
+                        autocomplete="off"
+                    >
+
+                    <button id="verify-lock" type="button">
+                        VERIFY CODE
+                    </button>
+
+                </div>
+
+                <p id="lock-feedback" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+        <section id="archive-success" hidden>
+
+            <div class="success-icon">✓</div>
+
+            <p class="success-label">ACCESS GRANTED</p>
+
+            <h2>ARCHIVE DECRYPTED</h2>
+
+            <div class="decrypt-output">
+                <p>> CODE ACCEPTED</p>
+                <p>> DECRYPTING PROJECT_0...</p>
+                <p>> ARCHIVE DECRYPTED</p>
+                <p class="final-warning">
+                    > YOU WERE NEVER SUPPOSED TO FIND THIS FILE.
+                </p>
+            </div>
+
+            <button id="unlock-level5" type="button">
+                MOVE TO THE NEXT->
+            </button>
+
+        </section>
+
+
+        <footer class="page-footer">
+            NEXORA SYSTEMS © // INTERNAL INVESTIGATION DIVISION
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="sidebar.js"></script>
+    <script src="script4ext.js"></script>
+
+</body>
+</html>
