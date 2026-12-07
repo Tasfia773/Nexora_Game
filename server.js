@@ -27,11 +27,11 @@ app.get('/',(req,res)=>{
 app.use('/',router);
 async function startServer(){
 try{
-   await  mongoose.connect("mongodb://localhost/nexora")
+  await mongoose.connect(process.env.MONGO_URI)
    console.log("MongoDB connected successfully!");
-app.listen(3000,()=>{
-    console.log("app listening on port 3000...")
-})
+app.listen(process.env.PORT || 3000, () => {
+    console.log("app listening...");
+});
 }
 catch(err){
     console.log(err)
